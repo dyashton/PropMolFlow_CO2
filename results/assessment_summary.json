@@ -1,0 +1,31 @@
+{
+  "corpus_unique_valid_excluding_benchmark": 1200,
+  "aromatic_N_chemotype_pool": 386,
+  "benchmark_molecules_excluded_from_candidates": 0,
+  "sdf_molecules_read": 1917,
+  "invalid_or_unparsable": 141,
+  "multi_fragment_skipped": 586,
+  "benchmark_ie_range_kcal_mol": [
+    -7.408918944,
+    -2.636514581
+  ],
+  "benchmark_count_below_minus_8": 0,
+  "sources_scanned": [
+    "sampling_input/**/ranked.csv",
+    "sampling_input/**/*.sdf (except example_*)",
+    "alternate_method_pasted (if present)"
+  ],
+  "excluded_from_corpus": "All SMILES in results/dft_benchmark_reference.csv",
+  "ranking_method": "Motif score + Morgan Tanimoto to strongest 20% of benchmark; aromatic N gate",
+  "literature_refs": [
+    "Moorthy et al., ChemPhysChem 2008 (CCSD(T)): CO2 binds N-heterocycles via in-plane N\u2192C Lewis acid-base + dispersion; pyridine ~4\u20135 kcal/mol baseline.",
+    "Multiple ring N sites enable cooperative binding (cf. naphthyridine multi-site CO2 in PCCP 2025, DOI:10.1039/D5CP01075F).",
+    "Fused aza systems (purine/imidazopyridine class) show stronger CCSD(T) CO2 affinity than monocycles (Moorthy 2008).",
+    "Hydroxy on N-heterocycles strengthens CO2 via synergistic N\u22efCO2 + O\u22efHO H-bonds; 2-hydroxypyridine ~\u221211.3 kcal/mol (PCCP 2025, DOI:10.1039/D5CP01075F).",
+    "Amino N-heterocycles H-bond to CO2 O atoms; coplanar N\u22efC + N\u2013H\u22efO motifs (pyridyl CO2 receptors, M06-2X, Ole Miss eGrove).",
+    "Nitro heterocycles in your DFT bench reach ~\u22127.4 kcal/mol; nitro O atoms provide CO2 contact sites (Comput Mater Sci 2023 carbophene study).",
+    "Electron-withdrawing CF3 on heterocycles increases polarity; CF3-pyridazines among stronger entries in your benchmark (~\u22126 kcal/mol).",
+    "Sulfonyl/sulfonate substituents appear among stronger benchmark heterocycles (~\u22126.9 kcal/mol class).",
+    "Cyanopyrimidine-type motifs in benchmark ~\u22126.8 kcal/mol; polarizes ring for electrostatic CO2 binding."
+  ]
+}

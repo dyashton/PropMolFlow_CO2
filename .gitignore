@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pt
+*.ckpt
+runs/
+runs_co2_large/
+data/co2_large/
+*.sdf
+results/xtb_ie/

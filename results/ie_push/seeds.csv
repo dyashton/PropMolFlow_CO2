@@ -1,0 +1,8 @@
+rank,smiles,dft_ie_kcal_mol,role
+1,O=[N+]([O-])c1ccnc2[nH]cnc12,-7.408918944,primary_parent
+2,Cc1cnccn1,-7.275437363,seed
+3,[O]S([O])(O)c1ncnc2[nH]cnc12,-6.911154458,seed
+4,C1=Cc2[nH]cnc2NC1,-6.883137499,seed
+5,N#Cc1ncnc2[nH]cnc12,-6.81733703,seed
+6,c1cncnc1,-6.643810084,seed
+7,Cn1cc2nn[nH]c2c1,-6.546002955,seed

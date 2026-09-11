@@ -1,0 +1,1073 @@
+[
+  {
+    "can": "CC[C@]1(O)CNN(CCc2nc3nc(C)c(O)nc3[nH]2)C1",
+    "score": 14.1,
+    "sim_s": 0.13333333333333333,
+    "sim_a": 0.17857142857142858,
+    "mw": 292.343,
+    "arom_n": 4,
+    "arom": 2,
+    "fused": 1,
+    "tags": [
+      "fused_N-heterocycle",
+      "multi_N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "NN(O)C[C@H]1Cc2nnc3c(O)cc(C(=O)O)cc3c2C1",
+    "score": 11.270491803278688,
+    "sim_s": 0.14754098360655737,
+    "sim_a": 0.14754098360655737,
+    "mw": 290.27900000000005,
+    "arom_n": 2,
+    "arom": 2,
+    "fused": 1,
+    "tags": [
+      "fused_N-heterocycle",
+      "multi_N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "CCc1ccc2c3cc(Cl)cnc3n3c2c1[C@H](O)CC3",
+    "score": 11.1,
+    "sim_s": 0.13333333333333333,
+    "sim_a": 0.15517241379310345,
+    "mw": 286.76200000000006,
+    "arom_n": 2,
+    "arom": 3,
+    "fused": 2,
+    "tags": [
+      "fused_N-heterocycle",
+      "multi_N-heteroarene"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "CN(CCC(=O)O)Cc1oc(-c2c(O)n[nH]c2O)nc1O",
+    "score": 10.938775510204081,
+    "sim_s": 0.24489795918367346,
+    "sim_a": 0.24489795918367346,
+    "mw": 298.255,
+    "arom_n": 3,
+    "arom": 2,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "Nc1c(C[C@@H](O)C(O)O)c(Cl)nc2[nH]c(Br)cc12",
+    "score": 10.615384615384615,
+    "sim_s": 0.1346153846153846,
+    "sim_a": 0.18,
+    "mw": 336.57300000000004,
+    "arom_n": 2,
+    "arom": 2,
+    "fused": 1,
+    "tags": [
+      "fused_N-heterocycle",
+      "multi_N-heteroarene",
+      "heteroaryl_NH2"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "Cc1c(O)ccnc1[C@@H](O)CI",
+    "score": 9.625,
+    "sim_s": 0.46875,
+    "sim_a": 0.46875,
+    "mw": 279.077,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "Cc1c(CO)ncnc1OCN",
+    "score": 9.6,
+    "sim_s": 0.3,
+    "sim_a": 0.3,
+    "mw": 169.18399999999997,
+    "arom_n": 2,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "O=C(OC[C@@H](O)CO)[C@@H](C(=O)Oc1c[nH]nn1)C(F)(F)F",
+    "score": 9.115384615384615,
+    "sim_s": 0.1346153846153846,
+    "sim_a": 0.18518518518518517,
+    "mw": 313.188,
+    "arom_n": 3,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene",
+      "CF3"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "NC[C@](O)(C(=O)O)[C@@H](O)c1cnccc1[N+](=O)[O-]",
+    "score": 9.0,
+    "sim_s": 0.2916666666666667,
+    "sim_a": 0.2916666666666667,
+    "mw": 257.202,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "nitro_substituent"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "N[C@@H]1C[C@@H]1[C@@H](O)Nc1cc(O)nnc1O",
+    "score": 8.90909090909091,
+    "sim_s": 0.1590909090909091,
+    "sim_a": 0.2,
+    "mw": 212.209,
+    "arom_n": 2,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "NCCCOCc1cc(Br)c(N)nc1[N+](=O)[O-]",
+    "score": 8.857142857142858,
+    "sim_s": 0.19642857142857142,
+    "sim_a": 0.2222222222222222,
+    "mw": 305.13200000000006,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "nitro_substituent",
+      "heteroaryl_NH2"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "NC(N)c1c(C(=O)O)cc(O)c2c1-c1ccc(O)cc1-2",
+    "score": 8.847826086956522,
+    "sim_s": 0.1956521739130435,
+    "sim_a": 0.1956521739130435,
+    "mw": 272.26,
+    "arom_n": 0,
+    "arom": 2,
+    "fused": 2,
+    "tags": [
+      "fused_N-heterocycle",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "CC(CN)Nc1cc(C(C)O)nc(N)n1",
+    "score": 8.846153846153847,
+    "sim_s": 0.15384615384615385,
+    "sim_a": 0.20454545454545456,
+    "mw": 211.26899999999998,
+    "arom_n": 2,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene",
+      "heteroaryl_NH2"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/top25_dft_candidates.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "Cc1cc(O)cc([C@H](C=N)C(C)C)n1",
+    "score": 8.772727272727273,
+    "sim_s": 0.2727272727272727,
+    "sim_a": 0.2727272727272727,
+    "mw": 192.26199999999997,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999/ranked.csv",
+      "sampling_input/co2_large_rerank_p999/top_k.sdf"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "NC(N)(Cc1cnc[nH]c1=O)C(=O)O",
+    "score": 8.511627906976745,
+    "sim_s": 0.20930232558139536,
+    "sim_a": 0.3055555555555556,
+    "mw": 198.182,
+    "arom_n": 2,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999_mw200.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw200/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "NC(=O)CCO[C@H](O)Cc1cnc(O)nc1N",
+    "score": 8.382352941176471,
+    "sim_s": 0.1568627450980392,
+    "sim_a": 0.22916666666666666,
+    "mw": 242.23499999999999,
+    "arom_n": 2,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene",
+      "heteroaryl_OH",
+      "heteroaryl_NH2"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "Cc1cnc2c(n1)[C@@](O)(CN)CC[C@@H]2O",
+    "score": 8.285714285714285,
+    "sim_s": 0.19047619047619047,
+    "sim_a": 0.2222222222222222,
+    "mw": 209.24899999999997,
+    "arom_n": 2,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_high.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank/ranked.csv",
+      "sampling_input/co2_large_rerank/top_k.sdf"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "CN=CN(c1nccc(O)c1C(F)(F)F)N1CC[C@@H](O)C1",
+    "score": 8.166666666666666,
+    "sim_s": 0.2222222222222222,
+    "sim_a": 0.22641509433962265,
+    "mw": 304.27200000000005,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "CF3",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "O=c1[nH]nc(CN(CO)CCO)c(Br)c1O",
+    "score": 8.011627906976745,
+    "sim_s": 0.20930232558139536,
+    "sim_a": 0.3,
+    "mw": 294.105,
+    "arom_n": 2,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "OCCN(O)c1nc(O)ccc1NO",
+    "score": 7.954545454545455,
+    "sim_s": 0.20454545454545456,
+    "sim_a": 0.20454545454545456,
+    "mw": 201.18200000000002,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "C[C@H](O)c1cc(N)cc(N)n1",
+    "score": 7.9,
+    "sim_s": 0.2,
+    "sim_a": 0.29411764705882354,
+    "mw": 153.18499999999997,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "heteroaryl_NH2"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "C[C@@H](NO)c1c([N+](=O)[O-])[nH]c(OCO)c1Br",
+    "score": 7.9,
+    "sim_s": 0.2,
+    "sim_a": 0.20833333333333334,
+    "mw": 296.077,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "nitro_substituent"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "NCC[C@@H](N)Nc1cc(Cl)c(Cl)c2cc(O)ccc12",
+    "score": 7.884615384615385,
+    "sim_s": 0.11538461538461539,
+    "sim_a": 0.17391304347826086,
+    "mw": 300.189,
+    "arom_n": 0,
+    "arom": 2,
+    "fused": 1,
+    "tags": [
+      "fused_N-heterocycle",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/top_k.sdf"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "Cc1cc([N+](=O)[O-])ncc1C(=O)O[C@H](N)C1(C)CN1C",
+    "score": 7.815789473684211,
+    "sim_s": 0.19298245614035087,
+    "sim_a": 0.24074074074074073,
+    "mw": 280.284,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "nitro_substituent"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "CNCCOn1cc(ON)c(CO)c1O",
+    "score": 7.797872340425532,
+    "sim_s": 0.19148936170212766,
+    "sim_a": 0.19148936170212766,
+    "mw": 217.22499999999997,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "results/top25_dft_candidates_full.csv",
+      "results/top25_dft_candidates_smiles.csv",
+      "results/top25_full.csv",
+      "results/top25_smiles.csv",
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large/top25_dft_candidates.csv",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "c1cnc(NCOCCN2CCOCC2)nn1",
+    "score": 7.787234042553191,
+    "sim_s": 0.14893617021276595,
+    "sim_a": 0.17307692307692307,
+    "mw": 239.27899999999994,
+    "arom_n": 3,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "N=C1CC[C@@H](CN)CCN1N[C@@H](c1ccnc(O)n1)[C@H](N)O",
+    "score": 7.605263157894736,
+    "sim_s": 0.17543859649122806,
+    "sim_a": 0.18333333333333332,
+    "mw": 309.3740000000001,
+    "arom_n": 2,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "CC1=C[C@H](NCCCCCO)CCn2c1ncc(O)c2=O",
+    "score": 7.568965517241379,
+    "sim_s": 0.1724137931034483,
+    "sim_a": 0.19642857142857142,
+    "mw": 293.367,
+    "arom_n": 2,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "N[C@@H](CO)NCNC(:Nc1cc([N+](=O)[O-])c[nH]c1=O):[N+](=O)[O-]",
+    "score": 7.5625,
+    "sim_s": 0.171875,
+    "sim_a": 0.19642857142857142,
+    "mw": 315.24600000000004,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "nitro_substituent"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "NCCc1nc(NCN)cc(O)c1O",
+    "score": 7.5,
+    "sim_s": 0.16666666666666666,
+    "sim_a": 0.20512820512820512,
+    "mw": 198.22600000000003,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw200.sdf",
+      "sampling_input/co2_large_rerank_p999_mw200/ranked.csv",
+      "sampling_input/co2_large_rerank_p999_mw200/top_k.sdf"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "C[C@](CN)(NC(=O)O)c1cc(N)nc(CC(=O)O)n1",
+    "score": 7.409090909090909,
+    "sim_s": 0.1590909090909091,
+    "sim_a": 0.20408163265306123,
+    "mw": 269.26099999999997,
+    "arom_n": 2,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene",
+      "heteroaryl_NH2"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "O=c1[nH]ncc(O[C@@H](CF)CNC[C@H]2CCCCN2)c1O",
+    "score": 7.375,
+    "sim_s": 0.15625,
+    "sim_a": 0.20967741935483872,
+    "mw": 300.33399999999995,
+    "arom_n": 2,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "O=[N+]([O-])c1cc(O)sc1C[C@@H]1NC[C@H](O)[C@@H]1O",
+    "score": 7.357142857142858,
+    "sim_s": 0.19642857142857142,
+    "sim_a": 0.19642857142857142,
+    "mw": 260.27099999999996,
+    "arom_n": 0,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "nitro_substituent",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "Cc1c(O)c(N)nc(O)c1C(=O)NC(N)N",
+    "score": 7.285714285714286,
+    "sim_s": 0.19047619047619047,
+    "sim_a": 0.2682926829268293,
+    "mw": 227.22400000000002,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "heteroaryl_OH",
+      "heteroaryl_NH2"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "CN(N)C[C@H](CC(N)=O)Nc1cc(O)nnc1C(=O)O",
+    "score": 7.277777777777778,
+    "sim_s": 0.14814814814814814,
+    "sim_a": 0.16,
+    "mw": 284.276,
+    "arom_n": 2,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "NCc1cc(N(CN2CCC2):[N+](=O)[O-])nc(CN)c1Cl",
+    "score": 7.241935483870968,
+    "sim_s": 0.14516129032258066,
+    "sim_a": 0.17307692307692307,
+    "mw": 300.75,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "nitro_substituent"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "COc1ncc(O[C@H]2CN(C3CC3)[C@H](O)[C@H]2N)c(=O)n1O",
+    "score": 7.241935483870968,
+    "sim_s": 0.14516129032258066,
+    "sim_a": 0.17543859649122806,
+    "mw": 298.299,
+    "arom_n": 2,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "Cc1c[nH]c([C@H]2[C@@H](O)[C@@H]2CO)c1CO",
+    "score": 7.2,
+    "sim_s": 0.225,
+    "sim_a": 0.225,
+    "mw": 197.23399999999995,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene"
+    ],
+    "srcs": [
+      "sampling_input/co2_large_rerank_t5_0_mw200/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "C=C(N)CCCOC[C@@H](N)c1sc(O)cc1[N+](=O)[O-]",
+    "score": 7.199999999999999,
+    "sim_s": 0.18333333333333332,
+    "sim_a": 0.18333333333333332,
+    "mw": 287.341,
+    "arom_n": 0,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "nitro_substituent",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "CNCc1c(C(F)(F)F)[nH]c(O)c1[C@@H](CN)CSO",
+    "score": 7.184210526315789,
+    "sim_s": 0.14035087719298245,
+    "sim_a": 0.14035087719298245,
+    "mw": 299.318,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "CF3",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "CC[C@@H](NCc1ccc(ON)c(O)c1[N+](=O)[O-])[C@H](C)O",
+    "score": 7.163934426229508,
+    "sim_s": 0.18032786885245902,
+    "sim_a": 0.19298245614035087,
+    "mw": 285.3,
+    "arom_n": 0,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "nitro_substituent",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "COc1oc(N)c(O)c1C(N)(O)O",
+    "score": 7.153846153846153,
+    "sim_s": 0.1794871794871795,
+    "sim_a": 0.21621621621621623,
+    "mw": 190.155,
+    "arom_n": 0,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "heteroaryl_OH",
+      "heteroaryl_NH2"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_t5_0_mw200.sdf",
+      "sampling_input/co2_large_rerank_t5_0_mw200/ranked.csv",
+      "sampling_input/co2_large_rerank_t5_0_mw200/top_k.sdf"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "Nc1cc(CC(O)(O)CC(O)O)c[nH]1",
+    "score": 7.136363636363637,
+    "sim_s": 0.13636363636363635,
+    "sim_a": 0.21621621621621623,
+    "mw": 202.21000000000004,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "heteroaryl_NH2"
+    ],
+    "srcs": [
+      "sampling_input/co2_large_rerank_p999_mw200/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "C=C(N[C@@H](O)C(=O)CNC)c1cc(CCCl)nn1O",
+    "score": 7.127118644067797,
+    "sim_s": 0.13559322033898305,
+    "sim_a": 0.17543859649122806,
+    "mw": 288.73499999999996,
+    "arom_n": 2,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "C[C@@H](O)Cc1nc(N)c(N)c(CCBr)c1O",
+    "score": 7.086956521739131,
+    "sim_s": 0.17391304347826086,
+    "sim_a": 0.2391304347826087,
+    "mw": 290.161,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "heteroaryl_OH",
+      "heteroaryl_NH2"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "C[C@H](NCO)Nc1nc(N)c2cc(N)cc(Br)cc1-2",
+    "score": 7.084905660377359,
+    "sim_s": 0.1320754716981132,
+    "sim_a": 0.17647058823529413,
+    "mw": 326.19800000000004,
+    "arom_n": 1,
+    "arom": 0,
+    "fused": 1,
+    "tags": [
+      "fused_N-heterocycle",
+      "N-heteroarene",
+      "heteroaryl_NH2"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "CC[C@H]1C[C@@H](N(C(=O)O)c2ncc(O)[nH]2)CN1",
+    "score": 7.084905660377359,
+    "sim_s": 0.1320754716981132,
+    "sim_a": 0.18867924528301888,
+    "mw": 240.263,
+    "arom_n": 2,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "C[C@@](O)(c1c(N)nc(O)c2c1CCC2)N(O)C(=O)CO",
+    "score": 7.076923076923077,
+    "sim_s": 0.17307692307692307,
+    "sim_a": 0.17307692307692307,
+    "mw": 283.284,
+    "arom_n": 1,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "N-heteroarene",
+      "heteroaryl_OH",
+      "heteroaryl_NH2"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "CCCC(=NC[C@H](C)N)c1nn(O)c(=O)o1",
+    "score": 7.055555555555555,
+    "sim_s": 0.12962962962962962,
+    "sim_a": 0.1509433962264151,
+    "mw": 228.252,
+    "arom_n": 2,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene",
+      "heteroaryl_OH"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  },
+  {
+    "can": "Cn1ccnc1C(O)=NC(=O)[C@@H](CN)CCO",
+    "score": 7.038461538461538,
+    "sim_s": 0.21153846153846154,
+    "sim_a": 0.21153846153846154,
+    "mw": 240.26299999999995,
+    "arom_n": 2,
+    "arom": 1,
+    "fused": 0,
+    "tags": [
+      "multi_N-heteroarene"
+    ],
+    "srcs": [
+      "sampling_input/co2_large/co2_heur_p999_mw300.sdf",
+      "sampling_input/co2_large_rerank_p999_mw300/ranked.csv"
+    ],
+    "pmf": true
+  }
+]
